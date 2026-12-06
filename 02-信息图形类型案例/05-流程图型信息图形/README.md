@@ -47,3 +47,10 @@
 - [编目型数据逻辑](../../01-信息图形数据逻辑/03-编目型信息图形概念定义.md)
 
 [返回案例类型目录](../00-案例索引/README.md)
+
+## 2026-12-06 参考案例补充
+
+以下案例经类型匹配复核后按用户要求收录。作者、原作出处及图内数值未全部核实，具体限制见各案例，不标注为事实已审定。
+
+- [05-CASE-0001 Marine Turtles：Life Cycle & Threats](./案例/CASE-0001-Marine Turtles：Life Cycle & Threats.md)
+- [05-CASE-0002 Health Insurance Process健康保险流程](./案例/CASE-0002-Health Insurance Process健康保险流程.md)

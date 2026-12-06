@@ -46,3 +46,10 @@ Education、Experience、Skills 和 Languages 等栏目以红色、字级和规�
 - [编目型数据逻辑](../../01-信息图形数据逻辑/03-编目型信息图形概念定义.md)
 
 [返回案例类型目录](../00-案例索引/README.md)
+
+## 2026-12-06 参考案例补充
+
+以下案例经类型匹配复核后按用户要求收录。作者、原作出处及图内数值未全部核实，具体限制见各案例，不标注为事实已审定。
+
+- [13-CASE-0001 Monique Steele可视化履历](./案例/CASE-0001-Monique Steele可视化履历.md)
+- [13-CASE-0002 Magdaléna Petrášová可视化履历](./案例/CASE-0002-Magdaléna Petrášová可视化履历.md)
