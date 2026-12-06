@@ -21,3 +21,11 @@
 - [Keith Bresnahan，2011，An Unused Esperanto](https://gwern.net/doc/technology/2011-bresnahan.pdf)，文章图1：用于核对Our Jobs Change的Pictograph Corporation归属及所引书籍。书籍出版年份不自动等于图片制作年份。
 
 本次仅核对具体作品归属线索，不将全部历史统计数值、原始印本和版本都标为已核实。对应案例见[案例研究](../03-案例研究/README.md)。
+
+## 新增核对线索
+
+- [David Rumsey欧洲生产图版目录](https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~325204~90094158:Monopolartige-Produktionen-europais)：条目14080.061；配对非欧洲图版为14080.062。图集出版背景与资料统计年份分开。
+- [David Rumsey迁移图条目列表](https://www.davidrumsey.com/luna/servlet/view/all/what/Diagram/Statistical%2BAtlas/when/1927?cic=RUMSEY~8~1&os=0&pgs=50&sort=pub_list_no%2Cseries_no%2Cseries_no)：条目14080.077，资料覆盖1920—1927。
+- [Andrew M. Shanken，The Uncharted Kahn](https://ced.berkeley.edu/wp-content/uploads/2022/11/Uncharted-Kahn.pdf#page=11)：图15用于核对新政机构图的Isotype Institute归属，不能据此为图符附加数量单位。
+
+本批食品需求图尚未找到对应原始馆藏记录，保留为编码可读、出处待核的方法案例，不以一般战时粮食历史文件代替作品出处。
