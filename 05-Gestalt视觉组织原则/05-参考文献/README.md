@@ -31,3 +31,16 @@
 ## 本批分类补充依据
 
 [Wagemans等（2012）：A Century of Gestalt Psychology in Visual Perception I](https://pmc.ncbi.nlm.nih.gov/articles/PMC3482144/)，Psychological Bulletin，138(6)，1172–1217，DOI：[10.1037/a0029333](https://doi.org/10.1037/a0029333)。用于核对经典分组、平行、共同变化、同步与连通性之间的概念差异。共同命运与同步需要时间变化证据；静态方向只作方向线索。此文献不是17张图片的原始来源。
+
+## 2026-12-06 六个补缺案例的直接来源
+
+| 来源 | 对应案例 | 核对范围 |
+|---|---|---|
+| [Palmer与Rock（1994）原文](https://link.springer.com/content/pdf/10.3758/BF03200760.pdf) | 0018、0019 | 期刊页40—41，Figure 10与11；元素连接与均匀连通性分开解释 |
+| [Anstis与Kim：Local and Global Motion](https://anstislab.ucsd.edu/illusions/local-and-global-motion-with-juno-kim/) | 0020 | 作者实验室页面、红点原MP4、连续帧位置变化 |
+| [Eugen Eşanu：原始设计文章](https://eugenesanu.com/writing/gestalt-principles/) | 0021、0023 | 第8、9节及各自原MP4；作为作者教学作品，非独立心理实验 |
+| [Caplovitz等：同步分组研究](https://pmc.ncbi.nlm.nih.gov/articles/PMC6871124/)，[DOI:10.1002/hbm.20429](https://doi.org/10.1002/hbm.20429) | 0022 | 原MOV附件、48帧同步／异步状态；媒体核验非行为实测 |
+| [Apple拖放指南](https://developer.apple.com/design/human-interface-guidelines/drag-and-drop.md) | 0021设计参考 | 多项成组拖放及drag flocking；不冒称本教学视频来自Apple |
+| [Microsoft Fluent 2骨架屏指南](https://fluent2.microsoft.design/components/web/react/core/skeleton/usage) | 0023设计参考 | Behavior部分的保持骨架动画同步建议；不冒称本教学视频来自Microsoft |
+
+两份连接案例来自同一论文的不同图，另两份应用示例来自同一作者的不同动画；分别计为案例，不计为独立研究重复。保留原始动态材料与循环预览，所有图片及动画的版权归原作者。无本库新增读者测试或医学结论。
